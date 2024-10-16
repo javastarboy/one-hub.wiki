@@ -60,7 +60,7 @@ docker images | grep 'martialbe/one-api' | grep -v 'latest' | awk '{print $3}' |
 echo "已移除旧的镜像."
 ```
 
-### Docker 命令方式 脚本
+## Docker 命令方式 脚本
 
 ```sh
 # 拉取最新镜像，并将输出存储在变量中
