@@ -12,10 +12,10 @@
 _本项目是基于[one-api](https://github.com/songquanpeng/one-api)的二开项目[one-hub](https://github.com/MartialBE/one-hub/)三次开发而来的，主要将原项目中的模块代码分离，模块化，并修改了前端界面。本项目同样遵循 MIT 协议。_
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/MartialBE/one-api/main/LICENSE">
-    <img src="https://img.shields.io/github/license/MartialBE/one-api?color=brightgreen" alt="license">
+  <a href="https://raw.githubusercontent.com/javastarboy/one-api/main/LICENSE">
+    <img src="https://img.shields.io/github/license/javastarboy/one-api?color=brightgreen" alt="license">
   </a>
-  <a href="https://github.com/MartialBE/one-api/releases/latest">
+  <a href="https://github.com/javastarboy/one-api/releases/latest">
     <img src="https://img.shields.io/github/v/release/MartialBE/one-api?color=brightgreen&include_prereleases" alt="release">
   </a>
   <a href="https://github.com/users/MartialBE/packages/container/package/one-api">
@@ -31,7 +31,7 @@ _本项目是基于[one-api](https://github.com/songquanpeng/one-api)的二开�
 
 **请不要和原版混用，因为新增功能，数据库与原版不兼容**
 
-[演示网站](https://one-api-martialbe.vercel.app/)
+[one-hub 作者演示网站](https://one-api-martialbe.vercel.app/)
 
 </div>
 
