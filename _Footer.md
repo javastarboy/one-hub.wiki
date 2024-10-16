@@ -1,1 +1,1 @@
-[AI大模型全栈通识教程](https://www.yuque.com/lhyyh/agi/introduce) | [AI聚合网站](https://javastarboy.com.cn) | [我的花园](https://www.yuque.com/lhyyh/ai)
+[AI大模型全栈通识教程](https://www.yuque.com/lhyyh/agi/introduce)  |  [AI聚合网站](https://javastarboy.com.cn)  |  [我的花园](https://www.yuque.com/lhyyh/ai)
