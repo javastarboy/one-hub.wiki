@@ -1,5 +1,5 @@
 
-### 宝塔用户
+## 宝塔用户
 
 如果你是宝塔面板部署，可以很方便添加计划任务
 
@@ -11,7 +11,7 @@
 cd /www/wwwroot/
 ```
 
-### 一般玩家
+## 一般玩家
 
 此脚本可以在 Crontab 中使用，但请确认你的 Crontab 可以找到正确的 Docker 命令。建议使用绝对路径。
 
@@ -21,7 +21,7 @@ cd /www/wwwroot/
 */5 * * * * /path/to/auto-update-lobe-chat.sh >> /path/to/auto-update-lobe-chat.log 2>&1
 ```
 
-### Docker Compose 脚本
+## Docker Compose 脚本
 
 ```sh
 # 拉取最新镜像，并将输出存储在变量中
